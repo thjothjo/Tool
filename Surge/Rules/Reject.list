@@ -1,5 +1,5 @@
 # 规则名称: Reject
-# 规则统计: 7639
+# 规则统计: 7638
 
 DOMAIN,1500020991.vodplayer.wxamedia.com
 DOMAIN,1500022744.vodplayer.wxamedia.com
@@ -332,7 +332,7 @@ DOMAIN,api.kingdata.ksyun.com
 DOMAIN,api.newad.ifeng.com
 DOMAIN,api.shanghailingye.cn
 DOMAIN,api.ssp.xcultur.com
-DOMAIN,api.statsig.com
+# api.statsig.com is routed by the AI ruleset.
 DOMAIN,api.touch-moblie.com
 DOMAIN,api.yfanads.com
 DOMAIN,api5-normal-quic-lf.ixigua.com

@@ -38325,7 +38325,7 @@ DOMAIN-SUFFIX,events.squarespace.com
 DOMAIN-SUFFIX,events.srfestival.com
 DOMAIN-SUFFIX,events.staffboom.com
 DOMAIN-SUFFIX,events.statesidefest.com
-DOMAIN-SUFFIX,events.statsigapi.net
+AND,((DOMAIN-SUFFIX,events.statsigapi.net), (NOT,((DOMAIN,events.statsigapi.net))))
 DOMAIN-SUFFIX,events.stevesmobilesecurity.com
 DOMAIN-SUFFIX,events.stocks.help
 DOMAIN-SUFFIX,events.stonkstutors.com
@@ -39406,7 +39406,7 @@ DOMAIN-SUFFIX,feature-flag-edge.live.clickbus.net
 DOMAIN-SUFFIX,feature.rottne.com
 DOMAIN-SUFFIX,featured.bradyid.com
 DOMAIN-SUFFIX,featured.perfectionholic.com
-DOMAIN-SUFFIX,featuregates.org
+AND,((DOMAIN-SUFFIX,featuregates.org), (NOT,((DOMAIN,featuregates.org))))
 DOMAIN-SUFFIX,feavq.freeeasemd.com
 DOMAIN-SUFFIX,febcyv.joshi-spa.jp
 DOMAIN-SUFFIX,febfcujk.com
