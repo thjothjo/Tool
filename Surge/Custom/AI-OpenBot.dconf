@@ -1,0 +1,9 @@
+# AI / OpenBot shared settings. No proxy credentials or subscription URLs.
+# Include the matching section from the device's existing profile.
+
+[Proxy Group]
+AI = select, 搬瓦工Tuic, include-all-proxies=0, icon-url=B1::Logos::ChatGPT #!REQUIREMENT "DEVICE_NAME=='Yang的MacBook Pro'"
+AI = select, Manual, HongKong, "United States", Singapore, Japan, Taiwan, icon-url=B1::Logos::ChatGPT #!REQUIREMENT "DEVICE_NAME!='Yang的MacBook Pro'"
+
+[Rule]
+DOMAIN-SUFFIX,openbot.run,DIRECT,extended-matching #!REQUIREMENT "DEVICE_NAME=='Yang的MacBook Pro'"
