@@ -1,0 +1,4 @@
+# User-maintained Stripe payment and Identity/KYC routing for Taiwan
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com
